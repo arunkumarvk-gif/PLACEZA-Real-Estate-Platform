@@ -33,15 +33,36 @@ def _resolve_dir(raw_path: str) -> Path:
     candidate.mkdir(parents=True, exist_ok=True)
     return candidate
 
+def _resolve_database_url(raw_url: str) -> str:
+    """Normalize Railway PostgreSQL URLs for psycopg 3."""
+    raw_url = raw_url.strip()
 
+    if raw_url.startswith("postgres://"):
+        return raw_url.replace(
+            "postgres://",
+            "postgresql+psycopg://",
+            1,
+        )
+
+    if raw_url.startswith("postgresql://"):
+        return raw_url.replace(
+            "postgresql://",
+            "postgresql+psycopg://",
+            1,
+        )
+
+    return _resolve_sqlite_url(raw_url)
 @dataclass(frozen=True)
 class Settings:
     """Centralized PLACEZA backend settings."""
+    seed_demo_data: bool = (
+    os.getenv("SEED_DEMO_DATA", "false").lower() == "true"
+    )
 
     app_name: str = os.getenv("APP_NAME", "PLACEZA")
     app_env: str = os.getenv("APP_ENV", "development")
-    database_url: str = _resolve_sqlite_url(
-        os.getenv("DATABASE_URL", "sqlite:///./data/placeza.db")
+    database_url: str = _resolve_database_url(
+    os.getenv("DATABASE_URL", "sqlite:///./data/placeza.db")
     )
     jwt_secret_key: str = os.getenv(
         "JWT_SECRET_KEY",

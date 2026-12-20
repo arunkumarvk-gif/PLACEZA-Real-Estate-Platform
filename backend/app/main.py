@@ -28,10 +28,14 @@ from app.db.init_db import init_db
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    """Safely initialize SQLite tables and fictional sample Bengaluru data on startup."""
-    init_db(seed=True)
-    yield
+    """Initialize demo data only when explicitly enabled."""
+    if settings.app_env == "development":
+        init_db(seed=True)
 
+    elif settings.seed_demo_data:
+        init_db(seed=True)
+
+    yield
 
 def create_app() -> FastAPI:
     """Create and configure the PLACEZA FastAPI application."""

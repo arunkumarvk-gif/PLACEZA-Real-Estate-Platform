@@ -11,7 +11,8 @@ depends_on = None
 
 def upgrade() -> None:
     if op.get_bind().dialect.name != "sqlite":
-        raise RuntimeError("The notifications migration currently supports SQLite only.")
+        # The PostgreSQL baseline already contains the notifications table.
+        return
     op.create_table(
         "notifications",
         sa.Column("id", sa.Integer(), primary_key=True),

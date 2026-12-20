@@ -1,6 +1,6 @@
-# PLACEZA Railway Deployment Guide
+# PLACEZA Railway Backend and PostgreSQL Deployment Guide
 
-This guide deploys the frontend, FastAPI backend, and PostgreSQL as separate Railway services.
+This guide deploys the FastAPI backend and PostgreSQL database to Railway. The React + Vite frontend is deployed separately to Vercel; follow [Vercel Frontend Deployment](vercel-deployment.md).
 
 ## 1. Before deploying
 
@@ -36,7 +36,7 @@ DATABASE_URL=${{Postgres.DATABASE_URL}}
 JWT_SECRET_KEY=<unique-random-secret-at-least-32-characters>
 JWT_ALGORITHM=HS256
 ACCESS_TOKEN_EXPIRE_MINUTES=720
-FRONTEND_ORIGINS=https://<your-frontend-domain>
+FRONTEND_ORIGINS=https://<your-vercel-domain>
 UPLOAD_DIR=/app/data/private_uploads
 SEED_DEMO_DATA=false
 GEMINI_API_KEY=<your-gemini-key-if-used>
@@ -55,21 +55,11 @@ Add a Railway Volume to the backend service and mount it at:
 
 The `UPLOAD_DIR` variable above stores private uploaded documents inside that volume. Without a persistent volume, files stored on the container filesystem can be lost when the service is redeployed or replaced.
 
-## 4. Frontend service
+## 4. Deploy the frontend on Vercel
 
-Create another service from the same repository and set its root directory to `/frontend`.
+Do not create a frontend service on Railway for this deployment plan. Import the same GitHub repository into Vercel and set its Root Directory to `frontend`. Configure the Vite build and `VITE_API_BASE_URL` variable as described in [Vercel Frontend Deployment](vercel-deployment.md).
 
-- Build command: `npm ci && npm run build`
-- Output directory: `dist`
-- Set the frontend service variable below before building:
-
-```env
-VITE_API_BASE_URL=https://<your-backend-domain>/api
-```
-
-Publish the frontend using Railway's static website deployment option if available for the selected service, with SPA fallback/rewrite to `index.html`. If you use a Node-based static server instead, configure it to serve the `dist` directory and fall back to `index.html` for client-side routes.
-
-After the frontend domain is generated, update the backend's `FRONTEND_ORIGINS` to the exact HTTPS frontend origin (scheme + hostname, no path), then redeploy the backend.
+After Vercel generates the production domain, set Railway `FRONTEND_ORIGINS` to that exact HTTPS origin (scheme + hostname, no path), then redeploy the backend.
 
 ## 5. Database migration notes
 
@@ -85,11 +75,11 @@ Important limitations:
 
 ## 6. Deployment verification
 
-After all services deploy:
+After both Railway services deploy:
 
-1. Open `https://<your-backend-domain>/api/health` and confirm the health response.
+1. Open `https://<your-backend-domain>/api/health` and confirm the health response reports `status: ok` and `database_connected: true`.
 2. Open `https://<your-backend-domain>/docs` and confirm FastAPI documentation loads (disable publicly in a later hardening step if needed).
-3. Open the frontend domain and test registration and login for each intended role.
+3. Open the Vercel frontend and test registration and login for each intended role.
 4. Test a buyer requirement submission, exact/close results, seller response, and protected disclosure.
 5. Upload a small permitted document, redeploy the backend, and confirm the document record and file remain available.
 6. Check Railway logs for database, migration, CORS, and startup errors.
@@ -101,6 +91,6 @@ Do not regard a successful build as proof that the production workflow is correc
 - Keep the GitHub repository private if public source visibility is not intentional.
 - Never commit `.env`, database files, uploaded documents, or API keys.
 - Use a unique production JWT secret and rotate it if exposed.
-- Restrict CORS to the real frontend domain.
+- Restrict CORS to the real Vercel frontend domain and any intentionally used custom domain.
 - Keep `SEED_DEMO_DATA=false` unless sample records are intentionally needed.
 - Back up PostgreSQL and the uploaded-documents volume independently.

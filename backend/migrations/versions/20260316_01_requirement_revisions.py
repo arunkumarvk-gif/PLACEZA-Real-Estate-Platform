@@ -6,7 +6,7 @@ from alembic import op
 import sqlalchemy as sa
 
 revision = "20260316_01"
-down_revision = None
+down_revision = "20261220_00"
 branch_labels = None
 depends_on = None
 
@@ -37,7 +37,8 @@ def _table_exists(connection, name: str) -> bool:
 def upgrade() -> None:
     connection = op.get_bind()
     if connection.dialect.name != "sqlite":
-        raise RuntimeError("The requirement-revision migration currently supports SQLite only.")
+        # Fresh PostgreSQL databases already receive the current schema from the baseline.
+        return
     if _table_exists(connection, "requirement_revisions"):
         raise RuntimeError(
             "requirement_revisions already exists without this Alembic revision; "

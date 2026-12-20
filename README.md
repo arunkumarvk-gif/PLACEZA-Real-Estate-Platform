@@ -83,3 +83,8 @@ python -m app.db.reset_demo
 ## Latest implementation update
 
 See [`docs/implementation_update_2026-12-17.md`](docs/implementation_update_2026-12-17.md) for the latest homepage requirement search, requirement-scoped results, matching-engine changes, verification results, and remaining environment/data dependencies.
+
+
+## Railway Deployment
+
+For Railway deployment with a PostgreSQL service, see [docs/railway-deployment.md](docs/railway-deployment.md). Production requires a strong `JWT_SECRET_KEY`, explicit `FRONTEND_ORIGINS`, PostgreSQL `DATABASE_URL`, and an explicit persistent volume for uploaded documents. Production schema changes are applied by Alembic during the backend deploy; automatic demo seeding is disabled by default.

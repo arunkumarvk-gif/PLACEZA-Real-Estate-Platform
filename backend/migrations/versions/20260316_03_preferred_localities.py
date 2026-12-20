@@ -14,7 +14,8 @@ depends_on = None
 def upgrade() -> None:
     connection = op.get_bind()
     if connection.dialect.name != "sqlite":
-        raise RuntimeError("The preferred-localities migration currently supports SQLite only.")
+        # The PostgreSQL baseline already contains preferred_localities_json.
+        return
 
     tables = set(sa.inspect(connection).get_table_names())
     if "requirement_criteria" not in tables:

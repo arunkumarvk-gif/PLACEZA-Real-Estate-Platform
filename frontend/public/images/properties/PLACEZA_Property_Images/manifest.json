@@ -1,0 +1,482 @@
+[
+  {
+    "property_id": "property-01",
+    "label": "Whitefield apartment",
+    "image_type": "exterior",
+    "file": "property-01/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-02",
+    "label": "Whitefield apartment",
+    "image_type": "exterior",
+    "file": "property-02/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-03",
+    "label": "Brookefield apartment",
+    "image_type": "exterior",
+    "file": "property-03/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-04",
+    "label": "Indiranagar apartment",
+    "image_type": "exterior",
+    "file": "property-04/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-05",
+    "label": "HSR Layout apartment",
+    "image_type": "exterior",
+    "file": "property-05/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-06",
+    "label": "Koramangala office",
+    "image_type": "exterior",
+    "file": "property-06/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-07",
+    "label": "MG Road showroom",
+    "image_type": "exterior",
+    "file": "property-07/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-08",
+    "label": "Hebbal villa",
+    "image_type": "exterior",
+    "file": "property-08/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-09",
+    "label": "Jayanagar apartment",
+    "image_type": "exterior",
+    "file": "property-09/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-10",
+    "label": "Sarjapur Road apartment",
+    "image_type": "exterior",
+    "file": "property-10/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-11",
+    "label": "Electronic City apartment",
+    "image_type": "exterior",
+    "file": "property-11/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-12",
+    "label": "Marathahalli apartment",
+    "image_type": "exterior",
+    "file": "property-12/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-13",
+    "label": "Rajajinagar apartment",
+    "image_type": "exterior",
+    "file": "property-13/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-14",
+    "label": "Yelahanka villa",
+    "image_type": "exterior",
+    "file": "property-14/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-15",
+    "label": "Bellandur office",
+    "image_type": "exterior",
+    "file": "property-15/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-16",
+    "label": "Banashankari retail showroom",
+    "image_type": "exterior",
+    "file": "property-16/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-17",
+    "label": "Peenya industrial workspace",
+    "image_type": "exterior",
+    "file": "property-17/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-18",
+    "label": "BTM Layout office",
+    "image_type": "exterior",
+    "file": "property-18/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-19",
+    "label": "Whitefield retail showroom",
+    "image_type": "exterior",
+    "file": "property-19/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-20",
+    "label": "JP Nagar commercial building",
+    "image_type": "exterior",
+    "file": "property-20/exterior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-01",
+    "label": "Whitefield apartment",
+    "image_type": "interior",
+    "file": "property-01/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-02",
+    "label": "Whitefield apartment",
+    "image_type": "interior",
+    "file": "property-02/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-03",
+    "label": "Brookefield apartment",
+    "image_type": "interior",
+    "file": "property-03/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-04",
+    "label": "Indiranagar apartment",
+    "image_type": "interior",
+    "file": "property-04/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-05",
+    "label": "HSR Layout apartment",
+    "image_type": "interior",
+    "file": "property-05/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-06",
+    "label": "Koramangala office",
+    "image_type": "interior",
+    "file": "property-06/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-07",
+    "label": "MG Road showroom",
+    "image_type": "interior",
+    "file": "property-07/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-08",
+    "label": "Hebbal villa",
+    "image_type": "interior",
+    "file": "property-08/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-09",
+    "label": "Jayanagar apartment",
+    "image_type": "interior",
+    "file": "property-09/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-10",
+    "label": "Sarjapur Road apartment",
+    "image_type": "interior",
+    "file": "property-10/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-11",
+    "label": "Electronic City apartment",
+    "image_type": "interior",
+    "file": "property-11/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-12",
+    "label": "Marathahalli apartment",
+    "image_type": "interior",
+    "file": "property-12/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-13",
+    "label": "Rajajinagar apartment",
+    "image_type": "interior",
+    "file": "property-13/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-14",
+    "label": "Yelahanka villa",
+    "image_type": "interior",
+    "file": "property-14/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-15",
+    "label": "Bellandur office",
+    "image_type": "interior",
+    "file": "property-15/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-16",
+    "label": "Banashankari retail showroom",
+    "image_type": "interior",
+    "file": "property-16/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-17",
+    "label": "Peenya industrial workspace",
+    "image_type": "interior",
+    "file": "property-17/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-18",
+    "label": "BTM Layout office",
+    "image_type": "interior",
+    "file": "property-18/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-19",
+    "label": "Whitefield retail showroom",
+    "image_type": "interior",
+    "file": "property-19/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-20",
+    "label": "JP Nagar commercial building",
+    "image_type": "interior",
+    "file": "property-20/interior.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-01",
+    "label": "Whitefield apartment",
+    "image_type": "gallery",
+    "file": "property-01/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-02",
+    "label": "Whitefield apartment",
+    "image_type": "gallery",
+    "file": "property-02/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-03",
+    "label": "Brookefield apartment",
+    "image_type": "gallery",
+    "file": "property-03/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-04",
+    "label": "Indiranagar apartment",
+    "image_type": "gallery",
+    "file": "property-04/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-05",
+    "label": "HSR Layout apartment",
+    "image_type": "gallery",
+    "file": "property-05/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-06",
+    "label": "Koramangala office",
+    "image_type": "gallery",
+    "file": "property-06/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-07",
+    "label": "MG Road showroom",
+    "image_type": "gallery",
+    "file": "property-07/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-08",
+    "label": "Hebbal villa",
+    "image_type": "gallery",
+    "file": "property-08/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-09",
+    "label": "Jayanagar apartment",
+    "image_type": "gallery",
+    "file": "property-09/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-10",
+    "label": "Sarjapur Road apartment",
+    "image_type": "gallery",
+    "file": "property-10/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-11",
+    "label": "Electronic City apartment",
+    "image_type": "gallery",
+    "file": "property-11/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-12",
+    "label": "Marathahalli apartment",
+    "image_type": "gallery",
+    "file": "property-12/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-13",
+    "label": "Rajajinagar apartment",
+    "image_type": "gallery",
+    "file": "property-13/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-14",
+    "label": "Yelahanka villa",
+    "image_type": "gallery",
+    "file": "property-14/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-15",
+    "label": "Bellandur office",
+    "image_type": "gallery",
+    "file": "property-15/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-16",
+    "label": "Banashankari retail showroom",
+    "image_type": "gallery",
+    "file": "property-16/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-17",
+    "label": "Peenya industrial workspace",
+    "image_type": "gallery",
+    "file": "property-17/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-18",
+    "label": "BTM Layout office",
+    "image_type": "gallery",
+    "file": "property-18/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-19",
+    "label": "Whitefield retail showroom",
+    "image_type": "gallery",
+    "file": "property-19/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  },
+  {
+    "property_id": "property-20",
+    "label": "JP Nagar commercial building",
+    "image_type": "gallery",
+    "file": "property-20/gallery.jpg",
+    "source": "AI-generated illustrative image cropped from a labeled catalog sheet",
+    "actual_property_photo": false
+  }
+]

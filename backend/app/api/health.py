@@ -1,4 +1,4 @@
-"""Health check router verifying backend and SQLite database status."""
+"""Health check router verifying backend and configured database status."""
 
 from fastapi import APIRouter, Depends
 from sqlalchemy import text

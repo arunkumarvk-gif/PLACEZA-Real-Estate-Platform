@@ -110,15 +110,22 @@ class Settings:
             raise RuntimeError(
                 "Production requires a unique JWT_SECRET_KEY of at least 32 characters."
             )
-        if self.database_url.startswith("sqlite"):
+        if not self.database_url.startswith("postgresql+psycopg://"):
             raise RuntimeError(
-                "Production must use persistent PostgreSQL DATABASE_URL, not SQLite."
+                "Production DATABASE_URL must be a PostgreSQL URL using the psycopg driver."
             )
-        if not self.frontend_origins or any(
-            origin == "*" for origin in self.frontend_origins
+        if (
+            not os.getenv("FRONTEND_ORIGINS")
+            or not self.frontend_origins
+            or any(
+                origin == "*"
+                or "localhost" in origin
+                or "127.0.0.1" in origin
+                for origin in self.frontend_origins
+            )
         ):
             raise RuntimeError(
-                "Production FRONTEND_ORIGINS must contain explicit frontend origins."
+                "Production requires FRONTEND_ORIGINS set to the deployed frontend HTTPS origin(s)."
             )
 
 

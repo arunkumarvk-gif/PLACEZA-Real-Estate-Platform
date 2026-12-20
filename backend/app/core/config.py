@@ -127,6 +127,14 @@ class Settings:
             raise RuntimeError(
                 "Production requires FRONTEND_ORIGINS set to the deployed frontend HTTPS origin(s)."
             )
+        if self.seed_demo_data and (
+            not os.getenv("DEMO_USER_PASSWORD")
+            or len(self.demo_user_password) < 16
+            or self.demo_user_password == "PlacezaDemo@2026"
+        ):
+            raise RuntimeError(
+                "When SEED_DEMO_DATA is enabled in production, set a unique DEMO_USER_PASSWORD of at least 16 characters."
+            )
 
 
 settings = Settings()

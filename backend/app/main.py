@@ -28,14 +28,16 @@ from app.db.init_db import init_db
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    """Initialize demo data only when explicitly enabled."""
+    """Initialize local development data; production schema is managed by Alembic."""
     if settings.app_env == "development":
         init_db(seed=True)
-
+    elif settings.app_env == "test":
+        init_db(seed=settings.seed_demo_data)
     elif settings.seed_demo_data:
+        # Explicit opt-in only. Run Alembic migrations before enabling this.
         init_db(seed=True)
-
     yield
+
 
 def create_app() -> FastAPI:
     """Create and configure the PLACEZA FastAPI application."""
